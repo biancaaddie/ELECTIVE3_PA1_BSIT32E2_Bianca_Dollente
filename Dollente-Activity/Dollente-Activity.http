@@ -1,0 +1,6 @@
+@Dollente_Activity_HostAddress = http://localhost:5043
+
+GET {{Dollente_Activity_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
